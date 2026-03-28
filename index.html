@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SSR Properties</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo">SSR Properties</div>
+
+        <nav class="nav-links">
+            <a href="#home" class="nav-item">Home</a>
+            <a href="#about" class="nav-item">About Us</a>
+            <a href="#projects" class="nav-item">Projects</a>
+            <a href="#blog" class="nav-item">Blog</a>
+            <a href="#contact" class="nav-item">Contact Us</a>
+        </nav>
+
+        <div class="nav-actions">
+            <button id="bookVisitBtn" class="btn-primary">Book Visit</button>
+        </div>
+    </header>
+
+    <!-- Book Visit Modal -->
+    <div id="bookVisitModal" class="modal">
+        <div class="modal-content">
+            <span id="closeModal" class="close">&times;</span>
+            <h2>Book a Visit</h2>
+            <p>Fill the form below and our team will contact you in 24 hours.</p>
+            <form id="visitForm">
+                <label for="name">Name</label>
+                <input id="name" name="name" type="text" placeholder="Your name" required>
+
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" placeholder="you@example.com" required>
+
+                <label for="phone">Phone</label>
+                <input id="phone" name="phone" type="tel" placeholder="+91 98765 43210" required>
+
+                <label for="project">Project</label>
+                <select id="project" name="project" required>
+                    <option value="">Pick a project</option>
+                    <option value="SSR Silicon Shine">SSR Silicon Shine</option>
+                    <option value="SSR Tranquila">SSR Tranquila</option>
+                    <option value="SSR Natura">SSR Natura</option>
+                </select>
+
+                <label for="date">Preferred Visit Date</label>
+                <input id="date" name="date" type="date" required>
+
+                <button type="submit" class="btn-primary">Request Visit</button>
+            </form>
+
+            <div id="modalSuccess" class="modal-success" style="display:none;">
+                <p>Your visit request has been received. We will contact you shortly.</p>
+                <button id="modalOkBtn" class="btn-primary">OK</button>
+            </div>
+        </div>
+    </div>
+
+    <section id="home">
+
+        <!-- 🔥 HERO SECTION -->
+        <div class="hero">
+            <div class="hero-overlay"></div>
+
+            <div class="hero-content">
+                <h1>Find Your Dream Property</h1>
+                <p>Luxury Villas • Premium Apartments • Smart Investments</p>
+
+                <div class="hero-actions">
+                    <a class="btn-primary" href="#projects">Explore Projects</a>
+                    <a class="btn-outline" href="#contact">Contact Us</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- 🔥 AUTO SLIDER -->
+        <section class="slider-section">
+            <h2>Featured Properties</h2>
+
+            <div class="slider">
+                <div class="slide-track">
+
+                    <!-- duplicate images for smooth infinite scroll -->
+                    <img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994">
+                    <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be">
+                    <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2">
+                    <img src="https://images.unsplash.com/photo-1507089947368-19c1da9775ae">
+                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c">
+                    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c">
+                    <img src="https://images.unsplash.com/photo-1599423300746-b62533397364">
+
+                    <!-- repeat for loop effect -->
+                    <img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994">
+                    <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be">
+
+                </div>
+            </div>
+        </section>
+
+    </section>
+
+    <section id="about" class="about">
+        <h2>About Us</h2>
+        <p>SSR Properties is a leading real estate developer with projects across top Indian cities, focusing on
+            sustainability, luxury, and community living.</p>
+
+        <!-- 🔥 ABOUT SECTION -->
+        <section class="about-section">
+            <div class="about-container">
+
+                <!-- Image Side -->
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c" alt="SSR Properties">
+                </div>
+
+                <!-- Content Side -->
+                <div class="about-content">
+                    <h2>SSR Properties</h2>
+                    <h4>“Innovation in Every Brick”</h4>
+                    <p class="location">Kithaganuru, KR Puram</p>
+
+                    <p>
+                        Since our inception in 2021, SSR Properties has been shaping modern living through quality
+                        developments and customer-centric service.
+                    </p>
+
+                    <p>
+                        At SSR Properties, we believe that every home is more than just a structure — it’s the
+                        foundation of dreams, comfort, and a better future.
+                    </p>
+
+                    <p>
+                        We specialize in residential plots, individual houses, and housing developments with a strong
+                        focus on quality, transparency, and customer satisfaction.
+                    </p>
+
+                    <button class="btn-primary">Explore Projects</button>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- 🔥 PROJECT DETAIL SECTION -->
+        <section class="project-section">
+            <div class="project-container">
+
+                <!-- Content -->
+                <div class="project-content">
+                    <h2>SSR Signature Gardenia</h2>
+                    <h4>Where Serenity Meets Sophistication</h4>
+
+                    <p>
+                        10 acres gated community with 225 houses & plots, offering modern lifestyle with world-class
+                        amenities.
+                    </p>
+
+                    <ul>
+                        <li>✔ 24/7 Security & Gated Community</li>
+                        <li>✔ 25, 30 & 35 ft Asphalt Roads</li>
+                        <li>✔ Integrated Drainage System</li>
+                        <li>✔ Borewell Water Supply</li>
+                        <li>✔ East, West & North Facing Homes</li>
+                    </ul>
+
+                    <button class="btn-primary">View Details</button>
+                </div>
+
+                <!-- Image -->
+                <div class="project-image">
+                    <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be" alt="Project">
+                </div>
+
+            </div>
+        </section>
+
+    </section>
+
+    <section id="projects" class="property-stage">
+        <h2>Our Projects</h2>
+
+        <div class="stage-container">
+
+            <div class="stage-card">
+                <img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994">
+                <div class="stage-content">
+                    <span class="status">On Going</span>
+                    <h3>SSR Silicon Shine</h3>
+                    <p>Bangalore</p>
+                </div>
+            </div>
+
+            <div class="stage-card">
+                <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be">
+                <div class="stage-content">
+                    <span class="status">On Going</span>
+                    <h3>SSR Tranquila</h3>
+                    <p>Hyderabad</p>
+                </div>
+            </div>
+
+            <div class="stage-card">
+                <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2">
+                <div class="stage-content">
+                    <span class="status">On Going</span>
+                    <h3>SSR Natura</h3>
+                    <p>Mumbai</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="blog" class="blog">
+        <h2>Latest Blog</h2>
+        <p>Stay updated with trends in real estate, property investment advice, and SSR project news.</p>
+        <section class="blog-section">
+            <div class="blog-container">
+
+                <!-- 12 CARDS -->
+                <!-- Use same structure, just duplicate with content -->
+
+                <!-- CARD -->
+                <div class="blog-card">
+                    <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa">
+                    <div class="blog-content">
+                        <h3>How Location Impacts Property Value</h3>
+                        <p>Strategic location boosts connectivity, amenities & long-term value.</p>
+                        <span>Mrs. Prathyusha • Feb 27, 2026 • 1 min read</span>
+                    </div>
+                </div>
+
+                <div class="blog-card">
+                    <img src="https://images.unsplash.com/photo-1501183638710-841dd1904471">
+                    <div class="blog-content">
+                        <h3>Future of Plotted Developments</h3>
+                        <p>Why investors prefer land over apartments.</p>
+                        <span>Mrs. Prathyusha • Feb 27, 2026 • 1 min read</span>
+                    </div>
+                </div>
+
+                <div class="blog-card">
+                    <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab">
+                    <div class="blog-content">
+                        <h3>Infrastructure & Property Prices</h3>
+                        <p>Infrastructure drives property value across India.</p>
+                        <span>Mrs. Prathyusha • Feb 21, 2026 • 1 min read</span>
+                    </div>
+                </div>
+
+                <!-- Duplicate for 12 -->
+                <!-- Just change titles slightly -->
+                <div class="blog-card"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c">
+                    <div class="blog-content">
+                        <h3>Real Estate Trends 2026</h3>
+                        <p>Market insights & growth areas.</p><span>SSR Team • Mar 2026</span>
+                    </div>
+                </div>
+
+                <div class="blog-card"><img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2">
+                    <div class="blog-content">
+                        <h3>Best Investment Locations</h3>
+                        <p>Top cities to invest in India.</p><span>SSR Team • Mar 2026</span>
+                    </div>
+                </div>
+
+                <div class="blog-card"><img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be">
+                    <div class="blog-content">
+                        <h3>Villa vs Apartment</h3>
+                        <p>Which is better for long term?</p><span>SSR Team • Mar 2026</span>
+                    </div>
+                </div>
+
+                <div class="blog-card"><img src="https://images.unsplash.com/photo-1507089947368-19c1da9775ae">
+                    <div class="blog-content">
+                        <h3>Gated Community Benefits</h3>
+                        <p>Security, lifestyle & value.</p><span>SSR Team • Mar 2026</span>
+                    </div>
+                </div>
+
+                <div class="blog-card"><img src="https://images.unsplash.com/photo-1599423300746-b62533397364">
+                    <div class="blog-content">
+                        <h3>Plot Investment Guide</h3>
+                        <p>Why land is best investment.</p><span>SSR Team • Mar 2026</span>
+                    </div>
+                </div>
+
+                <div class="blog-card"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c">
+                    <div class="blog-content">
+                        <h3>Smart Home Trends</h3>
+                        <p>Future ready homes.</p><span>SSR Team • Mar 2026</span>
+                    </div>
+                </div>
+
+                <div class="blog-card"><img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994">
+                    <div class="blog-content">
+                        <h3>Affordable Housing</h3>
+                        <p>Budget friendly homes.</p><span>SSR Team • Mar 2026</span>
+                    </div>
+                </div>
+
+                <div class="blog-card"><img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be">
+                    <div class="blog-content">
+                        <h3>Rental Income Guide</h3>
+                        <p>Passive income strategies.</p><span>SSR Team • Mar 2026</span>
+                    </div>
+                </div>
+
+                <div class="blog-card"><img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab">
+                    <div class="blog-content">
+                        <h3>Commercial vs Residential</h3>
+                        <p>Investment comparison.</p><span>SSR Team • Mar 2026</span>
+                    </div>
+                </div> 
+
+            </div>
+
+            <div class="load-more">
+                <button onclick="loadMore()">Load More</button>
+            </div>
+        </section>
+    </section>
+
+    <section id="contact" class="contact">
+        <section class="contact-section">
+ 
+            <h2>Have a Property Inquiry? We’re Here to Help</h2>
+            <p class="contact-sub">
+                Whether you're looking to buy, sell, or invest — our team is ready to guide you.
+            </p>
+
+            <div class="contact-container">
+
+                <!-- LEFT INFO CARD -->
+                <div class="contact-info">
+
+                    <h3>Inquire Today</h3>
+
+                    <div class="info-item">
+                        <h4>📞 Connect</h4>
+                        <p>+91 9900228668 <br> +91 9632616633</p>
+                    </div>
+
+                    <div class="info-item">
+                        <h4>📧 Reach Us</h4>
+                        <p>sales@ssrproperties.in</p>
+                    </div>
+
+                    <p class="info-text">
+                        Our experienced team ensures a smooth and confident real estate journey.
+                    </p>
+
+                </div>
+
+                <!-- RIGHT FORM CARD -->
+                <div class="contact-form">
+
+                    <h3>Book a Site Visit</h3>
+
+                    <form>
+                        <input type="text" placeholder="Your Name">
+                        <input type="tel" placeholder="Your Contact Number*" required>
+                        <textarea placeholder="Your Message"></textarea>
+
+                        <button type="submit" class="btn-primary">
+                            Book a Visit
+                        </button>
+                    </form>
+
+                </div>
+
+            </div>
+
+        </section>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
